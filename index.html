@@ -3,49 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AJ Rental Service | Goa</title>
+<meta name="theme-color" content="#101b2d">
+<meta name="description" content="AJ Rental Service car rentals in Goa. Enquire about Maruti Baleno manual and Maruti Fronx automatic rentals.">
+<title>AJ Rental Service | Car Rentals in Goa</title>
 <style>
-:root{--navy:#101c32;--gold:#f5b942;--light:#f5f7fb}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#182235;background:var(--light)}
-header{background:var(--navy);color:white;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.brand{font-size:23px;font-weight:800;letter-spacing:.5px}.brand span{color:var(--gold)}
-header a,.cta{background:var(--gold);color:#172033;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:8px}
-.hero{padding:70px 7%;background:linear-gradient(110deg,rgba(8,19,38,.92),rgba(8,19,38,.55)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80') center/cover;color:white}
-.hero h1{font-size:clamp(36px,6vw,62px);max-width:700px;margin:0 0 14px}.hero p{font-size:18px;max-width:560px;line-height:1.6}
-section{padding:48px 7%}.section-title{text-align:center;font-size:30px;margin:0 0 28px}
-.cars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
-.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 5px 22px #101c3212}
-.card img{width:100%;height:190px;object-fit:cover;background:#ddd}.card-content{padding:20px}.card h3{margin:0 0 8px;font-size:22px}.tag{display:inline-block;background:#fff2d5;padding:7px 10px;border-radius:20px;font-size:13px;font-weight:700}
-.contact{background:var(--navy);color:white;text-align:center}.contact p{line-height:1.7}.contact .cta{display:inline-block;margin-top:10px}
-footer{text-align:center;padding:18px;color:#667085;font-size:13px}
+:root{--navy:#101b2d;--gold:#f5bd4f;--ink:#172033;--muted:#657086;--line:#e8ebf0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+.wrap{width:min(1100px,90%);margin:auto}header{background:var(--navy);color:#fff}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{font-size:20px;font-weight:900;text-decoration:none;color:white}.logo span{color:var(--gold)}
+.nav a.cta,.btn{display:inline-block;background:var(--gold);color:#172033;text-decoration:none;font-weight:800;padding:12px 17px;border-radius:9px}
+.hero{padding:78px 0;background:linear-gradient(90deg,#081321ed,#08132188),url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=85") center/cover;color:#fff}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:850;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,62px);line-height:1.05;margin:14px 0;max-width:680px}
+.hero p{max-width:580px;color:#e0e6ef;line-height:1.7;font-size:17px}
+section{padding:58px 0}.heading{text-align:center;max-width:650px;margin:0 auto 30px}.heading h2{font-size:clamp(28px,4vw,38px);margin:8px 0}.heading p,.desc{color:var(--muted);line-height:1.65}
+.cars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 28px #101b2d10;background:white}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#eef0f3}
+.gallery img{width:100%;height:210px;object-fit:cover;display:block}
+.cardbody{padding:20px}.tag{display:inline-block;background:#fff2d2;color:#77520d;border-radius:20px;padding:6px 10px;font-size:11px;font-weight:900;letter-spacing:.7px}
+.card h3{font-size:24px;margin:11px 0 5px}.cardbody p{color:var(--muted);line-height:1.6}.price{font-weight:800;margin:14px 0}.price small{display:block;color:var(--muted);font-weight:500;font-size:12px}
+.booking{background:#fffaf0}.bookingbox{max-width:700px;margin:auto;background:#fff;padding:24px;border:1px solid #eee5d3;border-radius:16px}
+label{display:block;font-size:13px;font-weight:750;margin:0 0 6px}input,select,textarea{width:100%;padding:12px;border:1px solid #d9dfe8;border-radius:8px;font:inherit;margin-bottom:15px;background:white}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}button{border:0;cursor:pointer;font:inherit;width:100%}
+.note{font-size:12px;color:var(--muted);line-height:1.5}.contact{background:var(--navy);color:white;text-align:center}.contact p{color:#d7dfeb;line-height:1.7}
+footer{background:#0b1422;color:#aab5c6;text-align:center;padding:20px;font-size:12px}
+@media(max-width:700px){.cars{grid-template-columns:1fr}.gallery img{height:165px}.row{grid-template-columns:1fr}.hero{padding:62px 0}.nav{min-height:64px}}
 </style>
 </head>
 <body>
-<header><div class="brand">AJ <span>RENTAL SERVICE</span></div><a href="tel:+919322045656">Call: 93220 45656</a></header>
-<div class="hero">
-<h1>Explore Goa at your own pace.</h1>
-<p>Comfortable and convenient car rentals for your Goa trip. Choose your ride and get in touch with us to check availability.</p>
-<a class="cta" href="https://wa.me/919322045656?text=Hi%20AJ%20Rental%20Service%2C%20I%20want%20to%20enquire%20about%20a%20car%20rental.">Book on WhatsApp</a>
-</div>
-<section>
-<h2 class="section-title">Choose Your Ride</h2>
+<header><div class="wrap nav"><a class="logo" href="#">AJ <span>RENTAL SERVICE</span></a><a class="cta" href="https://wa.me/919322045656?text=Hi%20AJ%20Rental%20Service%2C%20I%20want%20to%20enquire%20about%20a%20car.">WhatsApp: 93220 45656</a></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">Car rentals · Goa, India</div><h1>Explore Goa at your own pace.</h1><p>Choose your ride and contact AJ Rental Service to ask about rental rates and availability. Easy enquiries directly through WhatsApp.</p><a class="btn" href="#booking">Enquire / Book Now</a></div></section>
+<section id="cars"><div class="wrap"><div class="heading"><div class="eyebrow">Our cars</div><h2>Choose your ride</h2><p>Photos supplied for AJ Rental Service. Contact us to confirm the vehicle, rental rate and availability.</p></div>
 <div class="cars">
-<article class="card">
-<img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=900&q=80" alt="Car image representing Maruti Baleno">
-<div class="card-content"><span class="tag">MANUAL</span><h3>Maruti Baleno</h3><p>Comfortable hatchback for city drives and exploring Goa.</p></div>
-</article>
-<article class="card">
-<img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80" alt="Car image representing Fronx">
-<div class="card-content"><span class="tag">AUTOMATIC</span><h3>Maruti Fronx</h3><p>A stylish, easy-to-drive option for your Goa getaway.</p></div>
-</article>
-</div>
-</section>
-<section class="contact">
-<h2 class="section-title">Ready to explore Goa?</h2>
-<p>Contact AJ Rental Service for bookings and availability.</p>
-<p><strong>Phone / WhatsApp: 93220 45656</strong><br>Location: Goa, India</p>
-<a class="cta" href="https://wa.me/919322045656?text=Hi%2C%20I%20would%20like%20to%20book%20a%20rental%20car.">Message us on WhatsApp</a>
-</section>
-<footer>© 2026 AJ Rental Service · Goa, India</footer>
-</body>
-</html>
+<article class="card"><div class="gallery"><img src="baleno-1.jpeg" alt="Maruti Baleno photo 1"><img src="baleno-2.jpeg" alt="Maruti Baleno photo 2"></div><div class="cardbody"><span class="tag">MANUAL</span><h3>Maruti Baleno</h3><p class="desc">A comfortable hatchback for exploring Goa.</p><div class="price">Contact us for rental rates<small>Price and availability on request</small></div><a class="btn" href="https://wa.me/919322045656?text=Hi%2C%20I%20am%20interested%20in%20the%20Maruti%20Baleno%20(manual).">Enquire about Baleno</a></div></article>
+<article class="card"><div class="gallery"><img src="fronx-1.jpeg" alt="Maruti Fronx photo 1"><img src="fronx-2.jpeg" alt="Maruti Fronx photo 2"></div><div class="cardbody"><span class="tag">AUTOMATIC</span><h3>Maruti Fronx</h3><p class="desc">A stylish automatic option for your Goa trip.</p><div class="price">Contact us for rental rates<small>Price and availability on request</small></div><a class="btn" href="https://wa.me/919322045656?text=Hi%2C%20I%20am%20interested%20in%20the%20Maruti%20Fronx%20(automatic).">Enquire about Fronx</a></div></article>
+</div></div></section>
+<section class="booking" id="booking"><div class="wrap"><div class="heading"><div class="eyebrow">Booking enquiry</div><h2>Plan your Goa drive</h2><p>Fill in your details and send your enquiry to us on WhatsApp.</p></div>
+<form class="bookingbox" id="bookingForm"><label for="name">Your name</label><input id="name" required placeholder="Enter your name"><label for="car">Choose a car</label><select id="car" required><option value="">Select a car</option><option>Maruti Baleno - Manual</option><option>Maruti Fronx - Automatic</option></select><div class="row"><div><label for="date">Pickup date</label><input id="date" type="date" required></div><div><label for="days">Number of days</label><input id="days" type="number" min="1" placeholder="e.g. 3" required></div></div><label for="message">Pickup location / message</label><textarea id="message" rows="3" placeholder="Tell us your pickup location or any details"></textarea><button class="btn" type="submit">Send enquiry on WhatsApp</button><p class="note">This is an enquiry only. Your booking is confirmed after AJ Rental Service replies.</p></form></div></section>
+<section class="contact"><div class="wrap"><div class="eyebrow">Contact us</div><h2>Ready to explore Goa?</h2><p>Call or WhatsApp: <strong>93220 45656</strong><br>Goa, India</p><a class="btn" href="https://wa.me/919322045656?text=Hi%20AJ%20Rental%20Service%2C%20please%20share%20car%20rental%20details.">Chat on WhatsApp</a></div></section>
+</main><footer>© 2026 AJ Rental Service · Goa, India</footer>
+<script>
+document.getElementById('bookingForm').addEventListener('submit',function(e){e.preventDefault();const n=document.getElementById('name').value.trim(),c=document.getElementById('car').value,d=document.getElementById('date').value,days=document.getElementById('days').value,m=document.getElementById('message').value.trim()||'Not specified';const text=`Hi AJ Rental Service, I want to enquire about a rental car.\nName: ${n}\nCar: ${c}\nPickup date: ${d}\nNumber of days: ${days}\nPickup location/message: ${m}`;window.location.href='https://wa.me/919322045656?text='+encodeURIComponent(text);});
+</script>
+</body></html>
